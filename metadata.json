@@ -1,0 +1,7 @@
+{
+  "name": "OmniMind AI Professional",
+  "description": "A professional-grade AI suite integrating Gemini 3 Pro, Veo Video Generation, Maps Grounding, and Advanced Image Synthesis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
